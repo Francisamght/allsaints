@@ -1,0 +1,10 @@
+# Built by build.py
+site/
+data/saints.db
+__pycache__/
+
+# Reference pictures made by other people: kept on this computer only
+art/references/
+
+# Excel lock files
+~$*
